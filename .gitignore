@@ -1,0 +1,39 @@
+# Private notes (career context, interview prep). Never commit.
+.private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Spark / data produced locally
+spark-warehouse/
+metastore_db/
+derby.log
+data/local/
+
+# Terraform
+infra/terraform/**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

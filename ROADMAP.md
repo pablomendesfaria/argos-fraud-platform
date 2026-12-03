@@ -15,11 +15,11 @@ Goal: a clean, professional repository with CI before any feature exists.
 
 **Learn:** uv workflows, ruff, mypy, pytest refresh, GitHub Actions basics, Conventional Commits, ADRs.
 
-- [ ] `uv init` as a package (`src/argos`), Python 3.12 pinned in `.python-version`
+- [x] `uv init` as a package (`src/argos`), Python 3.12 pinned in `.python-version`
 - [ ] Dev dependencies: ruff, mypy, pytest, pytest-cov, pre-commit
-- [ ] Configure ruff + mypy (strict on `src/`) in `pyproject.toml`
+- [x] Configure ruff + mypy (strict on `src/`) in `pyproject.toml`
 - [ ] `pre-commit` hooks: ruff, ruff-format, end-of-file, trailing whitespace
-- [ ] A first trivial function + test, to prove the toolchain works
+- [x] A first trivial function + test, to prove the toolchain works
 - [ ] GitHub Actions CI: lint + type check + tests on every push and PR
 - [ ] Branch protection on `main` (PR required, CI must pass)
 - [ ] `README.md` skeleton: one-paragraph pitch, architecture placeholder, "How to run", status badge

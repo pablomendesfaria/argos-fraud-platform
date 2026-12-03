@@ -1,10 +1,10 @@
 [project]
 name = "argos"
 version = "0.1.0"
-description = "Add your description here"
+description = "Fraud detection data platform for a simulated Brazilian digital bank (Pix & cards): medallion lakehouse, Airflow, Spark, Iceberg, FastAPI."
 readme = "README.md"
 authors = [
-    { name = "Pablo Mendes Faria", email = "pablomendesfaria@gmail.com" }
+    { name = "Pablo Mendes Faria", email = "48353092+pablomendesfaria@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = []
@@ -23,7 +23,7 @@ dev = [
 
 [tool.ruff]
 target-version = "py312"
-line-length = 150
+line-length = 120
 
 [tool.ruff.lint]
 select = [
@@ -50,6 +50,3 @@ addopts = [
     "--strict-markers"
 ]
 testpaths = ["tests"]
-markers = [
-    "unit: marks unit tests",
-]

@@ -136,7 +136,7 @@ argos-fraud-platform/
 > Update this section at the end of every work session.
 
 - **Phase:** 0 — Foundations
-- **Last done:** repository created; CONTEXT, AGENTS, ROADMAP and first ADRs written. Linear project set up with Phase 0 and Phase 1 issues (ARG-1 to ARG-28).
-- **In progress:** ARG-1 — Python toolchain (uv, ruff, mypy, pytest).
+- **Last done:** ARG-1 — Python toolchain (uv, ruff, mypy, pytest).
+- **In progress:** ARG-2 — Add pre-commit hooks.
 - **Next:** remaining Phase 0 issues (ARG-2 to ARG-7).
 - **Open questions:** see `ROADMAP.md` → "Decisions to make".
